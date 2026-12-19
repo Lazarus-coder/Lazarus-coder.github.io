@@ -9,6 +9,10 @@
     <link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
     <link rel="alternate" type="application/atom+xml" title="{{ site.name }} — writing" href="{{ '/feed.xml' | relative_url }}">
 
+    {% if page.url == '/' %}
+    <link rel="alternate" type="text/plain" title="{{ site.name }} — post index" href="{{ '/llms.txt' | relative_url }}">
+    {% endif %}
+
     <script>
       (function () {
         try {

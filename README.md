@@ -17,6 +17,7 @@ _includes/     meta, sea (site background canvas)
 assets/js/     dandelion.js — the canvas engine (vanilla, no deps)
 images/        portrait (me.jpg) + generated og card
 style.scss     all styling (design tokens, light/dark)
+llms.txt       plain-text index of published posts, generated from site.posts
 ```
 
 ## Writing a new post

@@ -1,0 +1,17 @@
+---
+layout: null
+permalink: /llms.txt
+sitemap: false
+---
+# {{ site.name }}
+
+> {{ site.description }}
+
+## Writing
+{% for post in site.posts %}
+- [{{ post.title | strip_html | normalize_whitespace | replace: '[', '\[' | replace: ']', '\]' }}]({{ post.url | absolute_url }}) — {{ post.date | date: "%Y-%m-%d" }}{% endfor %}
+
+## Site
+
+- [About]({{ '/about/' | absolute_url }})
+- [Atom feed]({{ '/feed.xml' | absolute_url }})
